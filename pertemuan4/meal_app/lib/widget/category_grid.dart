@@ -18,8 +18,8 @@ class CategoryGridItem extends StatelessWidget {
         decoration: BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              category.color.withOpacity(0.55),
-              category.color.withOpacity(0.9),
+              category.color.withOpacity(1),
+              category.color.withOpacity(1),
             ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,

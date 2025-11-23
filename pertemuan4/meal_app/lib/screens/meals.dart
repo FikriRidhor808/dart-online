@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:meal_app/models/meal.dart';
+import 'meal_detail.dart';
 
 class MealsScreen extends StatelessWidget {
   const MealsScreen({super.key, required this.title, required this.meals});
@@ -15,16 +16,12 @@ class MealsScreen extends StatelessWidget {
         children: [
           Text(
             "No Foods",
-            style: Theme.of(context).textTheme.headlineLarge!.copyWith(
-              color: Theme.of(context).colorScheme.onBackground,
-            ),
+            style: Theme.of(context).textTheme.headlineLarge,
           ),
           const SizedBox(height: 16),
           Text(
-            "Try selecting different category",
-            style: Theme.of(context).textTheme.bodyLarge!.copyWith(
-              color: Theme.of(context).colorScheme.onBackground,
-            ),
+            "Try selecting another category",
+            style: Theme.of(context).textTheme.bodyLarge,
           ),
         ],
       ),
@@ -33,16 +30,29 @@ class MealsScreen extends StatelessWidget {
     if (meals.isNotEmpty) {
       content = ListView.builder(
         itemCount: meals.length,
-        itemBuilder: (ctx, index) => Text(meals[index].title,
+        itemBuilder: (ctx, index) => ListTile(
+          leading: Image.network(
+            meals[index].imageUrl,
+            width: 60,
+            height: 60,
+            fit: BoxFit.cover,
+          ),
+          title: Text(meals[index].title),
+          subtitle: Text("${meals[index].duration} min"),
+          onTap: () {
+            Navigator.of(context).push(
+              MaterialPageRoute(
+                builder: (ctx) => MealDetailScreen(meal: meals[index]),
+              ),
+            );
+          },
         ),
       );
     }
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(title)
-        ),
-        body: content,
-      );
+      appBar: AppBar(title: Text(title)),
+      body: content,
+    );
   }
 }

@@ -36,7 +36,7 @@ const availableCategories = [
   Category(
   id: 'd7', 
   title: 'Ice Water',
-  color: Colors.lime
+  color: Color.fromARGB(255, 194, 214, 14)
   ),
   Category(
   id: 'd8', 
@@ -59,8 +59,8 @@ const dummyMeals = [
   Meal(
     id: 'm1',
     categories: [
-      'c1',
-      'c2',
+      'd1',
+      'd2',
     ],
     title: 'Spaghetti with Tomato Sauce',
     affordability: Affordability.affordable,
@@ -93,7 +93,7 @@ const dummyMeals = [
   Meal(
     id: 'm2',
     categories: [
-      'c2',
+      'd2',
     ],
     title: 'Toast Hawaii',
     affordability: Affordability.affordable,
@@ -121,8 +121,8 @@ const dummyMeals = [
   Meal(
     id: 'm3',
     categories: [
-      'c2',
-      'c3',
+      'd2',
+      'd3',
     ],
     title: 'Classic Hamburger',
     affordability: Affordability.pricey,
@@ -153,7 +153,7 @@ const dummyMeals = [
   Meal(
     id: 'm4',
     categories: [
-      'c4',
+      'd4',
     ],
     title: 'Wiener Schnitzel',
     affordability: Affordability.luxurious,
@@ -188,9 +188,9 @@ const dummyMeals = [
   Meal(
     id: 'm5',
     categories: [
-      'c2'
-          'c5',
-      'c10',
+      'd2'
+      'd5',
+      'd10',
     ],
     title: 'Salad with Smoked Salmon',
     affordability: Affordability.luxurious,
@@ -224,8 +224,8 @@ const dummyMeals = [
   Meal(
     id: 'm6',
     categories: [
-      'c6',
-      'c10',
+      'd6',
+      'd10',
     ],
     title: 'Delicious Orange Mousse',
     affordability: Affordability.affordable,
@@ -260,7 +260,7 @@ const dummyMeals = [
   Meal(
     id: 'm7',
     categories: [
-      'c7',
+      'd7',
     ],
     title: 'Pancakes',
     affordability: Affordability.affordable,
@@ -291,7 +291,7 @@ const dummyMeals = [
   Meal(
     id: 'm8',
     categories: [
-      'c8',
+      'd8',
     ],
     title: 'Creamy Indian Chicken Curry',
     affordability: Affordability.pricey,
@@ -324,7 +324,7 @@ const dummyMeals = [
   Meal(
     id: 'm9',
     categories: [
-      'c9',
+      'd9',
     ],
     title: 'Chocolate Souffle',
     affordability: Affordability.affordable,
@@ -373,9 +373,9 @@ const dummyMeals = [
   Meal(
     id: 'm10',
     categories: [
-      'c2',
-      'c5',
-      'c10',
+      'd2',
+      'd5',
+      'd10',
     ],
     title: 'Asparagus Salad with Cherry Tomatoes',
     affordability: Affordability.luxurious,
@@ -405,4 +405,3 @@ const dummyMeals = [
     isLactoseFree: true,
   ),
 ];
-
